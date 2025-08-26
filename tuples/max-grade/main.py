@@ -1,0 +1,5 @@
+grades = (5, 3, 4, 2, 5, 1, 4)
+max_grade = max(grades)
+min_grade = min(grades)
+print(f"Max grade: {max_grade}")
+print(f"Min grade: {min_grade}")
